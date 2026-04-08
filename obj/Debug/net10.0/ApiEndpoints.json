@@ -1,0 +1,81 @@
+[
+  {
+    "ContainingType": "siddhatechproject.Controllers.BankAccountController",
+    "Method": "GetAccountHolder",
+    "RelativePath": "bank/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "siddhatechproject.Controllers.BankAccountController",
+    "Method": "GetAllAccount",
+    "RelativePath": "bank/All-Holder",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "siddhatechproject.Controllers.BankAccountController",
+    "Method": "CreateBankHolder",
+    "RelativePath": "bank/Create-Holder",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "bankAccountDTO",
+        "Type": "siddhatechproject.DTO.BankAccountDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "siddhatechproject.Controllers.BankAccountController",
+    "Method": "DeleteBankHolder",
+    "RelativePath": "bank/Delete-Holder/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "siddhatechproject.Controllers.BankAccountController",
+    "Method": "UpdateBankHolder",
+    "RelativePath": "bank/Update-Holder/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "bankAccountDTO",
+        "Type": "siddhatechproject.DTO.BankAccountDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
