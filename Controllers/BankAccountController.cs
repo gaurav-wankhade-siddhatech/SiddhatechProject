@@ -64,5 +64,12 @@ using siddhatechproject.Services;
                 var message = await _services.DeleteBankAccount(id);
                 return Ok(message);
             }
+
+
+            [HttpGet]
+            public async Task<IActionResult> Greeting()
+        {
+            return Ok("welcome !!");
+        }
         }
     }

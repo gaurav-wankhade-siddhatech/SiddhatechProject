@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "dRMheyJ547M=",
+  "dgSpecHash": "DoUWxM0aSYQ=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Siddhatech\\source\\repos\\SiddhatechProject\\siddhatechproject.csproj",
+  "projectFilePath": "F:\\project\\SiddhatechProject\\siddhatechproject.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Siddhatech\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
     "C:\\Users\\Siddhatech\\.nuget\\packages\\automapper.extensions.microsoft.dependencyinjection\\12.0.1\\automapper.extensions.microsoft.dependencyinjection.12.0.1.nupkg.sha512",
@@ -65,9 +65,9 @@
       "code": "NU1903",
       "level": "Warning",
       "message": "Package 'AutoMapper' 12.0.1 has a known high severity vulnerability, https://github.com/advisories/GHSA-rvv3-g6hj-g44x",
-      "projectPath": "C:\\Users\\Siddhatech\\source\\repos\\SiddhatechProject\\siddhatechproject.csproj",
+      "projectPath": "F:\\project\\SiddhatechProject\\siddhatechproject.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\Siddhatech\\source\\repos\\SiddhatechProject\\siddhatechproject.csproj",
+      "filePath": "F:\\project\\SiddhatechProject\\siddhatechproject.csproj",
       "libraryId": "AutoMapper",
       "targetGraphs": [
         "net10.0"
