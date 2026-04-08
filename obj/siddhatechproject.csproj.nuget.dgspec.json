@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Siddhatech\\source\\repos\\SiddhatechProject\\siddhatechproject.csproj": {}
+    "F:\\project\\SiddhatechProject\\siddhatechproject.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Siddhatech\\source\\repos\\SiddhatechProject\\siddhatechproject.csproj": {
+    "F:\\project\\SiddhatechProject\\siddhatechproject.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Siddhatech\\source\\repos\\SiddhatechProject\\siddhatechproject.csproj",
+        "projectUniqueName": "F:\\project\\SiddhatechProject\\siddhatechproject.csproj",
         "projectName": "siddhatechproject",
-        "projectPath": "C:\\Users\\Siddhatech\\source\\repos\\SiddhatechProject\\siddhatechproject.csproj",
+        "projectPath": "F:\\project\\SiddhatechProject\\siddhatechproject.csproj",
         "packagesPath": "C:\\Users\\Siddhatech\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Siddhatech\\source\\repos\\SiddhatechProject\\obj\\",
+        "outputPath": "F:\\project\\SiddhatechProject\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
